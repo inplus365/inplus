@@ -237,19 +237,20 @@
       <p class="section-desc">구매대행, 제작, 입점, 플리마켓 참가 등 무엇이든 남겨주세요.</p>
     </div>
     <div class="form-panel" style="max-width:720px;margin:0 auto;">
-      <form data-demo-form>
+      <form data-sheet-form>
+        <input type="hidden" name="formType" value="리뜨리그룹_문의">
         <div class="form-grid">
           <div class="field">
             <label>이름<span class="req">*</span></label>
-            <input type="text" placeholder="홍길동" required>
+            <input type="text" name="이름" placeholder="홍길동" required>
           </div>
           <div class="field">
             <label>연락처<span class="req">*</span></label>
-            <input type="tel" placeholder="010-0000-0000" required>
+            <input type="tel" name="연락처" placeholder="010-0000-0000" required>
           </div>
           <div class="field full">
             <label>문의 유형<span class="req">*</span></label>
-            <select required>
+            <select name="문의유형" required>
               <option value="">선택해주세요</option>
               <option>구매대행 문의</option>
               <option>제품 제작 문의</option>
@@ -259,7 +260,7 @@
           </div>
           <div class="field full">
             <label>문의 내용</label>
-            <textarea placeholder="문의하실 내용을 자유롭게 작성해주세요."></textarea>
+            <textarea name="문의내용" placeholder="문의하실 내용을 자유롭게 작성해주세요."></textarea>
           </div>
         </div>
         <label class="field-check">
@@ -269,7 +270,7 @@
         <button type="submit" class="btn btn-primary btn-block btn-lg">문의 접수하기</button>
         <div class="form-note">
           <span>ⓘ</span>
-          <span>본 사이트는 데모 UI로 실제 개인정보나 신청 데이터는 전송·저장되지 않습니다.</span>
+          <span>입력하신 정보는 담당자 확인용 스프레드시트에 안전하게 접수됩니다.</span>
         </div>
       </form>
     </div>
@@ -350,6 +351,7 @@
   </div>
 </footer>
 
+<script src="../js/sheets-config.js"></script>
 <script src="../js/main.js"></script>
 </body>
 </html>

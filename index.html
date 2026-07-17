@@ -197,19 +197,20 @@
       </div>
 
       <div class="form-content" id="loan-form">
-        <form data-demo-form>
+        <form data-sheet-form>
+          <input type="hidden" name="formType" value="INPLUS_대출신청">
           <div class="form-grid">
             <div class="field">
               <label>이름<span class="req">*</span></label>
-              <input type="text" placeholder="홍길동" required>
+              <input type="text" name="이름" placeholder="홍길동" required>
             </div>
             <div class="field">
               <label>연락처<span class="req">*</span></label>
-              <input type="tel" placeholder="010-0000-0000" required>
+              <input type="tel" name="연락처" placeholder="010-0000-0000" required>
             </div>
             <div class="field">
               <label>대출 목적<span class="req">*</span></label>
-              <select required>
+              <select name="대출목적" required>
                 <option value="">선택해주세요</option>
                 <option>생활안정자금</option>
                 <option>사업자금</option>
@@ -220,11 +221,11 @@
             </div>
             <div class="field">
               <label>희망 금액</label>
-              <input type="text" placeholder="예: 3,000만원">
+              <input type="text" name="희망금액" placeholder="예: 3,000만원">
             </div>
             <div class="field full">
               <label>추가 요청사항</label>
-              <textarea placeholder="현재 상황이나 궁금하신 점을 남겨주세요."></textarea>
+              <textarea name="요청사항" placeholder="현재 상황이나 궁금하신 점을 남겨주세요."></textarea>
             </div>
           </div>
           <label class="field-check">
@@ -234,25 +235,26 @@
           <button type="submit" class="btn btn-primary btn-block btn-lg">대출 신청하기</button>
           <div class="form-note">
             <span>ⓘ</span>
-            <span>본 사이트는 데모 UI로 실제 개인정보나 신청 데이터는 전송·저장되지 않습니다.</span>
+            <span>입력하신 정보는 담당자 확인용 스프레드시트에 안전하게 접수됩니다.</span>
           </div>
         </form>
       </div>
 
       <div class="form-content" id="consult-form" style="display:none;">
-        <form data-demo-form>
+        <form data-sheet-form>
+          <input type="hidden" name="formType" value="INPLUS_상담신청">
           <div class="form-grid">
             <div class="field">
               <label>이름<span class="req">*</span></label>
-              <input type="text" placeholder="홍길동" required>
+              <input type="text" name="이름" placeholder="홍길동" required>
             </div>
             <div class="field">
               <label>연락처<span class="req">*</span></label>
-              <input type="tel" placeholder="010-0000-0000" required>
+              <input type="tel" name="연락처" placeholder="010-0000-0000" required>
             </div>
             <div class="field full">
               <label>상담 분야<span class="req">*</span></label>
-              <select required>
+              <select name="상담분야" required>
                 <option value="">선택해주세요</option>
                 <option>신용관리 상담</option>
                 <option>대출전략 상담</option>
@@ -262,7 +264,7 @@
             </div>
             <div class="field full">
               <label>상담 내용</label>
-              <textarea placeholder="상담받고 싶은 내용을 자유롭게 작성해주세요."></textarea>
+              <textarea name="상담내용" placeholder="상담받고 싶은 내용을 자유롭게 작성해주세요."></textarea>
             </div>
           </div>
           <label class="field-check">
@@ -272,7 +274,7 @@
           <button type="submit" class="btn btn-primary btn-block btn-lg">상담 신청하기</button>
           <div class="form-note">
             <span>ⓘ</span>
-            <span>본 사이트는 데모 UI로 실제 개인정보나 신청 데이터는 전송·저장되지 않습니다.</span>
+            <span>입력하신 정보는 담당자 확인용 스프레드시트에 안전하게 접수됩니다.</span>
           </div>
         </form>
       </div>
@@ -348,6 +350,7 @@
   </div>
 </footer>
 
+<script src="js/sheets-config.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

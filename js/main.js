@@ -29,24 +29,43 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* 폼 제출 UI 시뮬레이션 (실제 전송 없음) */
-  document.querySelectorAll('form[data-demo-form]').forEach((form) => {
+  /* 폼 제출 → 구글 스프레드시트 접수 */
+  document.querySelectorAll('form[data-sheet-form]').forEach((form) => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
+
+      if (!window.SHEET_WEBAPP_URL) {
+        alert('스프레드시트 연동이 아직 설정되지 않았습니다.\njs/sheets-config.js 파일에 Google Apps Script 웹 앱 URL을 입력해주세요. (SETUP-SHEETS.md 참고)');
+        return;
+      }
+
       const btn = form.querySelector('button[type="submit"]');
       const original = btn ? btn.textContent : '';
       if (btn) {
-        btn.textContent = '접수되었습니다 ✓';
+        btn.textContent = '접수 중...';
         btn.disabled = true;
       }
-      setTimeout(() => {
-        alert('신청이 접수되었습니다. 담당자가 확인 후 순차적으로 연락드리겠습니다.\n(본 사이트는 데모 UI로, 실제 데이터는 전송되지 않습니다.)');
-        form.reset();
-        if (btn) {
-          btn.textContent = original;
-          btn.disabled = false;
-        }
-      }, 400);
+
+      const params = new URLSearchParams(new FormData(form));
+
+      fetch(window.SHEET_WEBAPP_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: params,
+      })
+        .then(() => {
+          alert('신청이 접수되었습니다. 담당자가 확인 후 순차적으로 연락드리겠습니다.');
+          form.reset();
+        })
+        .catch(() => {
+          alert('접수 중 오류가 발생했습니다. 잠시 후 다시 시도해주세요.');
+        })
+        .finally(() => {
+          if (btn) {
+            btn.textContent = original;
+            btn.disabled = false;
+          }
+        });
     });
   });
 
