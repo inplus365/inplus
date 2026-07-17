@@ -10,4 +10,4 @@
 //
 // 자세한 안내는 저장소의 SETUP-SHEETS.md 문서를 참고하세요.
 
-window.SHEET_WEBAPP_URL = "";
+window.SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbyJ-KFXXW6JIhtI35myCg75K634Amc7JJv1y_lTrGI5Z_8k_bd4KzDx8bV5ywx_9QR_mg/exec";
