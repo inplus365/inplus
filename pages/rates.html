@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘의 대출금리 | INPLUS</title>
+<meta name="description" content="최근 24시간 주택담보·오피스텔·전세대출 비교 최저금리 요약">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<style>
+  .rates-wrap { padding: 48px 16px 72px; max-width: 960px; margin: 0 auto; }
+  .rates-wrap h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 6px; color: var(--navy-900); }
+  .rates-meta { color: var(--gray-500); margin: 0 0 28px; font-size: .95rem; }
+  .rate-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .rate-card { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-sm); }
+  .rate-card h2 { font-size: 1.05rem; margin: 0 0 12px; color: var(--navy-800); }
+  .rate-card .big { font-size: 2rem; font-weight: 800; color: var(--navy-900); font-variant-numeric: tabular-nums; }
+  .rate-card .row { display: flex; justify-content: space-between; color: var(--gray-700); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .rate-card .none { color: var(--gray-500); }
+  .rates-table-wrap { overflow-x: auto; margin-top: 36px; }
+  .rates-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .rates-table th, .rates-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--gray-300); white-space: nowrap; }
+  .rates-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .rates-table th { color: var(--gray-500); font-weight: 600; }
+  .rates-error { padding: 20px; border-radius: var(--radius); background: var(--gray-100); color: var(--gray-700); }
+</style>
+</head>
+<body>
+<main class="rates-wrap">
+  <p><a href="../index.html">← INPLUS 홈</a></p>
+  <h1>오늘의 대출금리</h1>
+  <p class="rates-meta" id="meta">불러오는 중…</p>
+  <div class="rate-cards" id="cards"></div>
+  <div class="rates-table-wrap"><table class="rates-table" id="table" hidden>
+    <thead><tr><th>시각(KST)</th><th>구분</th><th>용도</th><th style="text-align:right">최저금리</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</main>
+<script>
+(function () {
+  var LABELS = { "아파트담보대출": "아파트 담보대출", "주거용오피스텔": "주거용 오피스텔", "전세대출": "전세대출" };
+  var pct = function (v) { return v == null ? "-" : Number(v).toFixed(2) + "%"; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  fetch("../data/rates/latest.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      document.getElementById("meta").textContent =
+        "기준: " + d.windowFrom + " ~ " + d.generatedAt + " (KST, 최근 24시간 비교 최저금리)";
+      var cards = Object.keys(LABELS).map(function (k) {
+        var s = (d.summary || {})[k] || { count: 0 };
+        if (!s.count) return '<div class="rate-card"><h2>' + LABELS[k] + '</h2><div class="none">공개 금리 없음</div></div>';
+        return '<div class="rate-card"><h2>' + LABELS[k] + '</h2><div class="big">' + pct(s.min) +
+          '</div><div class="row"><span>중앙값</span><span>' + pct(s.median) +
+          '</span></div><div class="row"><span>건수</span><span>' + s.count + '건</span></div></div>';
+      });
+      document.getElementById("cards").innerHTML = cards.join("");
+      var items = d.items || [];
+      if (items.length) {
+        document.querySelector("#table tbody").innerHTML = items.map(function (i) {
+          return "<tr><td>" + esc(i.finishAt) + "</td><td>" + esc(LABELS[i.category] || i.category) +
+            "</td><td>" + esc(i.method) + '</td><td class="num">' + pct(i.minRate) + "</td></tr>";
+        }).join("");
+        document.getElementById("table").hidden = false;
+      }
+    })
+    .catch(function () {
+      document.getElementById("meta").innerHTML = '<span class="rates-error">금리 데이터를 불러오지 못했습니다.</span>';
+    });
+})();
+</script>
+</body>
+</html>
