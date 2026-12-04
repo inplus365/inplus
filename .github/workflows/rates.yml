@@ -26,11 +26,19 @@ jobs:
       - name: Collect rates
         run: python scripts/collect_rates.py
 
+      - name: Install browser
+        run: |
+          pip install playwright==1.47.0
+          python -m playwright install --with-deps chromium
+
+      - name: Collect bank rate tables
+        run: python scripts/collect_banks.py
+
       - name: Commit report data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add data/rates/latest.json
+          git add data/rates/latest.json data/rates/banks.json
           if git diff --cached --quiet; then
             echo "no changes"
           else

@@ -4,64 +4,146 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>오늘의 대출금리 | INPLUS</title>
-<meta name="description" content="최근 24시간 주택담보·오피스텔·전세대출 비교 최저금리 요약">
+<meta name="description" content="아파트·주거용 오피스텔·전세대출 은행별 기간별 금리와 부수거래 조건">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <style>
-  .rates-wrap { padding: 48px 16px 72px; max-width: 960px; margin: 0 auto; }
+  .rates-wrap { padding: 48px 16px 72px; max-width: 1040px; margin: 0 auto; }
   .rates-wrap h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 6px; color: var(--navy-900); }
-  .rates-meta { color: var(--gray-500); margin: 0 0 28px; font-size: .95rem; }
-  .rate-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-  .rate-card { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-sm); }
-  .rate-card h2 { font-size: 1.05rem; margin: 0 0 12px; color: var(--navy-800); }
-  .rate-card .big { font-size: 2rem; font-weight: 800; color: var(--navy-900); font-variant-numeric: tabular-nums; }
+  .rates-meta { color: var(--gray-500); margin: 0 0 20px; font-size: .95rem; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
+  .tab { border: 1px solid var(--gray-300); background: var(--white); color: var(--navy-800); border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; font-size: .95rem; }
+  .tab[aria-selected="true"] { background: var(--navy-900); border-color: var(--navy-900); color: var(--white); }
+  .lowest { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 18px; }
+  .low-chip { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius); padding: 10px 14px; box-shadow: var(--shadow-sm); min-width: 120px; }
+  .low-chip .p { color: var(--gray-500); font-size: .82rem; }
+  .low-chip .r { font-size: 1.35rem; font-weight: 800; color: var(--navy-900); font-variant-numeric: tabular-nums; }
+  .low-chip .b { color: var(--gray-700); font-size: .82rem; }
+  .sec-title { font-size: 1.05rem; color: var(--navy-800); margin: 0 0 10px; }
+  .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--gray-300); border-radius: var(--radius); background: var(--white); }
+  .bank-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .bank-table th, .bank-table td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--gray-300); vertical-align: top; }
+  .bank-table tr:last-child td { border-bottom: 0; }
+  .bank-table th { color: var(--gray-500); font-weight: 600; white-space: nowrap; background: var(--gray-100); }
+  .bank-table td.nm { font-weight: 700; color: var(--navy-900); white-space: nowrap; }
+  .rt { display: inline-block; white-space: nowrap; margin: 0 10px 2px 0; font-variant-numeric: tabular-nums; }
+  .rt b { color: var(--navy-900); }
+  .rt .per { color: var(--gray-500); font-size: .85em; margin-right: 3px; }
+  .rt .chg { font-size: .78em; margin-left: 3px; }
+  .chg.up { color: #d14343; } .chg.dn { color: #1f8a5b; }
+  .anc { color: var(--gray-700); font-size: .86rem; min-width: 220px; }
+  details.more { margin-top: 4px; font-size: .84rem; color: var(--gray-700); }
+  details.more summary { cursor: pointer; color: var(--navy-800); }
+  details.more dl { margin: 6px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; }
+  details.more dt { color: var(--gray-500); white-space: nowrap; }
+  details.more dd { margin: 0; }
+  .muted { color: var(--gray-500); }
+  .compare { margin-top: 48px; }
+  .compare h2 { font-size: 1.2rem; color: var(--navy-900); margin: 0 0 4px; }
+  .rate-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 14px; }
+  .rate-card { background: var(--white); border: 1px solid var(--gray-300); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow-sm); }
+  .rate-card h3 { font-size: 1rem; margin: 0 0 10px; color: var(--navy-800); }
+  .rate-card .big { font-size: 1.8rem; font-weight: 800; color: var(--navy-900); font-variant-numeric: tabular-nums; }
   .rate-card .row { display: flex; justify-content: space-between; color: var(--gray-700); margin-top: 6px; font-variant-numeric: tabular-nums; }
-  .rate-card .none { color: var(--gray-500); }
-  .rates-table-wrap { overflow-x: auto; margin-top: 36px; }
-  .rates-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
-  .rates-table th, .rates-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--gray-300); white-space: nowrap; }
-  .rates-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
-  .rates-table th { color: var(--gray-500); font-weight: 600; }
-  .rates-error { padding: 20px; border-radius: var(--radius); background: var(--gray-100); color: var(--gray-700); }
+  .rates-error { padding: 16px; border-radius: var(--radius); background: var(--gray-100); color: var(--gray-700); }
 </style>
 </head>
 <body>
 <main class="rates-wrap">
   <p><a href="../index.html">← INPLUS 홈</a></p>
   <h1>오늘의 대출금리</h1>
-  <p class="rates-meta" id="meta">불러오는 중…</p>
-  <div class="rate-cards" id="cards"></div>
-  <div class="rates-table-wrap"><table class="rates-table" id="table" hidden>
-    <thead><tr><th>시각(KST)</th><th>구분</th><th>용도</th><th style="text-align:right">최저금리</th></tr></thead>
-    <tbody></tbody>
-  </table></div>
+  <p class="rates-meta" id="bmeta">불러오는 중…</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panel"></div>
+
+  <section class="compare">
+    <h2>최근 24시간 비교 최저금리</h2>
+    <p class="rates-meta" id="meta">불러오는 중…</p>
+    <div class="rate-cards" id="cards"></div>
+  </section>
 </main>
 <script>
 (function () {
-  var LABELS = { "아파트담보대출": "아파트 담보대출", "주거용오피스텔": "주거용 오피스텔", "전세대출": "전세대출" };
+  var CATS = [
+    { key: "아파트담보대출", label: "아파트" },
+    { key: "주거용오피스텔", label: "주거용 오피스텔" },
+    { key: "전세대출", label: "전세" }
+  ];
+  var NOTE_LABELS = [["condition", "금리 조건"], ["preferential", "우대"], ["prepayment", "중도상환"], ["etc", "기타"]];
   var pct = function (v) { return v == null ? "-" : Number(v).toFixed(2) + "%"; };
-  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var bankData = null, current = 0;
+
+  function chg(c) {
+    if (!c || c === "=" || /0\.00$/.test(c)) return "";
+    var cls = c.indexOf("▲") === 0 ? "up" : (c.indexOf("▼") === 0 ? "dn" : "");
+    return '<span class="chg ' + cls + '">' + esc(c) + "</span>";
+  }
+  function rateCell(row) {
+    if (!row) return '<span class="muted">-</span>';
+    return row.rates.map(function (x) {
+      return '<span class="rt"><span class="per">' + esc(x.period) + "</span><b>" + pct(x.rate) + "</b>" + chg(x.change) + "</span>";
+    }).join("");
+  }
+
+  function render() {
+    var cat = CATS[current], c = bankData.categories[cat.key];
+    document.querySelectorAll("#tabs .tab").forEach(function (t, i) { t.setAttribute("aria-selected", i === current ? "true" : "false"); });
+    var panel = document.getElementById("panel");
+    if (!c || !c.banks.length) { panel.innerHTML = '<div class="rates-error">공개된 금리가 없습니다.</div>'; return; }
+    var labels = [];
+    c.banks.forEach(function (b) { b.rows.forEach(function (r) { if (labels.indexOf(r.label) < 0) labels.push(r.label); }); });
+
+    var low = '<h2 class="sec-title">기간별 최저금리</h2><div class="lowest">' + c.lowestByPeriod.map(function (l) {
+      return '<div class="low-chip"><div class="p">' + esc(l.period) + '</div><div class="r">' + pct(l.rate) +
+        '</div><div class="b">' + esc(l.bank) + " · " + esc(l.label) + "</div></div>";
+    }).join("") + "</div>";
+
+    var head = "<tr><th>금융사</th>" + labels.map(function (l) { return "<th>" + esc(l) + "</th>"; }).join("") + "<th>부수거래</th></tr>";
+    var body = c.banks.map(function (b) {
+      var byLabel = {}; b.rows.forEach(function (r) { byLabel[r.label] = r; });
+      var n = b.notes || {};
+      var extra = NOTE_LABELS.filter(function (k) { return n[k[0]]; });
+      var more = extra.length ? '<details class="more"><summary>조건 보기</summary><dl>' + extra.map(function (k) {
+        return "<dt>" + k[1] + "</dt><dd>" + esc(n[k[0]]) + "</dd>";
+      }).join("") + "</dl></details>" : "";
+      return '<tr><td class="nm">' + esc(b.name) + "</td>" +
+        labels.map(function (l) { return "<td>" + rateCell(byLabel[l]) + "</td>"; }).join("") +
+        '<td class="anc">' + (n.ancillary ? esc(n.ancillary) : '<span class="muted">-</span>') + more + "</td></tr>";
+    }).join("");
+    panel.innerHTML = low + '<h2 class="sec-title">금융사별 금리</h2><div class="tbl-wrap"><table class="bank-table"><thead>' +
+      head + "</thead><tbody>" + body + "</tbody></table></div>";
+  }
+
+  fetch("../data/rates/banks.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      bankData = d;
+      var first = (d.categories[CATS[0].key] || {}).asOf || "";
+      document.getElementById("bmeta").textContent = (first ? first + " · " : "") + "수집 " + d.generatedAt + " (KST)";
+      document.getElementById("tabs").innerHTML = CATS.map(function (c, i) {
+        return '<button class="tab" role="tab" data-i="' + i + '">' + c.label + "</button>";
+      }).join("");
+      document.querySelectorAll("#tabs .tab").forEach(function (t) {
+        t.addEventListener("click", function () { current = +t.getAttribute("data-i"); render(); });
+      });
+      render();
+    })
+    .catch(function () {
+      document.getElementById("bmeta").innerHTML = '<span class="rates-error">은행별 금리 데이터를 불러오지 못했습니다.</span>';
+    });
+
   fetch("../data/rates/latest.json", { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
-      document.getElementById("meta").textContent =
-        "기준: " + d.windowFrom + " ~ " + d.generatedAt + " (KST, 최근 24시간 비교 최저금리)";
-      var cards = Object.keys(LABELS).map(function (k) {
-        var s = (d.summary || {})[k] || { count: 0 };
-        if (!s.count) return '<div class="rate-card"><h2>' + LABELS[k] + '</h2><div class="none">공개 금리 없음</div></div>';
-        return '<div class="rate-card"><h2>' + LABELS[k] + '</h2><div class="big">' + pct(s.min) +
+      document.getElementById("meta").textContent = "기준: " + d.windowFrom + " ~ " + d.generatedAt + " (KST)";
+      document.getElementById("cards").innerHTML = CATS.map(function (c) {
+        var s = (d.summary || {})[c.key] || { count: 0 };
+        if (!s.count) return '<div class="rate-card"><h3>' + c.label + '</h3><div class="muted">공개 금리 없음</div></div>';
+        return '<div class="rate-card"><h3>' + c.label + '</h3><div class="big">' + pct(s.min) +
           '</div><div class="row"><span>중앙값</span><span>' + pct(s.median) +
-          '</span></div><div class="row"><span>건수</span><span>' + s.count + '건</span></div></div>';
-      });
-      document.getElementById("cards").innerHTML = cards.join("");
-      var items = d.items || [];
-      if (items.length) {
-        document.querySelector("#table tbody").innerHTML = items.map(function (i) {
-          return "<tr><td>" + esc(i.finishAt) + "</td><td>" + esc(LABELS[i.category] || i.category) +
-            "</td><td>" + esc(i.method) + '</td><td class="num">' + pct(i.minRate) + "</td></tr>";
-        }).join("");
-        document.getElementById("table").hidden = false;
-      }
+          '</span></div><div class="row"><span>건수</span><span>' + s.count + "건</span></div></div>";
+      }).join("");
     })
     .catch(function () {
       document.getElementById("meta").innerHTML = '<span class="rates-error">금리 데이터를 불러오지 못했습니다.</span>';
