@@ -26,11 +26,17 @@ jobs:
       - name: Collect rates
         run: python scripts/collect_rates.py
 
+      - name: Probe findsr (temporary)
+        run: |
+          pip install playwright==1.47.0
+          python -m playwright install --with-deps chromium
+          python scripts/probe_findsr.py
+
       - name: Commit report data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add data/rates/latest.json
+          git add data/rates/latest.json data/rates/raw
           if git diff --cached --quiet; then
             echo "no changes"
           else
