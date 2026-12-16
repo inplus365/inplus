@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16 00:28",
+  "generatedAt": "2026-12-16 18:31",
   "categories": {
     "아파트담보대출": {
-      "asOf": "2026.12.15(화) 기준 금리표",
+      "asOf": "2026.12.16(수) 기준 금리표",
       "periods": [
         "3개월",
         "6개월",
@@ -16,43 +16,43 @@
       "lowestByPeriod": [
         {
           "period": "3개월",
-          "rate": 4.95,
+          "rate": 5.04,
           "bank": "기업은행",
           "label": "매매"
         },
         {
           "period": "6개월",
-          "rate": 4.79,
-          "bank": "IM뱅크",
+          "rate": 4.87,
+          "bank": "신한은행",
           "label": "매매"
         },
         {
           "period": "1년",
-          "rate": 4.81,
+          "rate": 4.9,
           "bank": "우리은행",
           "label": "매매"
         },
         {
           "period": "3년",
-          "rate": 4.95,
+          "rate": 4.91,
           "bank": "부산은행",
           "label": "매매"
         },
         {
           "period": "5년주기",
-          "rate": 4.68,
+          "rate": 4.64,
           "bank": "신한은행",
           "label": "매매"
         },
         {
           "period": "5년혼합",
-          "rate": 4.93,
+          "rate": 4.88,
           "bank": "부산은행",
           "label": "매매"
         },
         {
           "period": "10년고정",
-          "rate": 5.01,
+          "rate": 4.97,
           "bank": "기업은행",
           "label": "매매"
         },
@@ -72,8 +72,8 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.03,
-                  "change": "="
+                  "rate": 5.12,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "5년주기",
@@ -87,8 +87,8 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.23,
-                  "change": "="
+                  "rate": 5.32,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "5년주기",
@@ -114,13 +114,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.88,
-                  "change": "▼0.02"
+                  "rate": 4.87,
+                  "change": "▼0.01"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.68,
-                  "change": "▼0.02"
+                  "rate": 4.64,
+                  "change": "▼0.04"
                 }
               ]
             },
@@ -129,13 +129,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.28,
-                  "change": "▼0.02"
+                  "rate": 5.27,
+                  "change": "▼0.01"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.98,
-                  "change": "▼0.02"
+                  "rate": 4.94,
+                  "change": "▼0.04"
                 }
               ]
             }
@@ -157,12 +157,12 @@
                 {
                   "period": "6개월",
                   "rate": 5.08,
-                  "change": "▼0.01"
+                  "change": "▼0.00"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.74,
-                  "change": "▼0.00"
+                  "rate": 4.7,
+                  "change": "▼0.04"
                 }
               ]
             },
@@ -172,12 +172,12 @@
                 {
                   "period": "6개월",
                   "rate": 5.28,
-                  "change": "▼0.01"
+                  "change": "▼0.00"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.94,
-                  "change": "▼0.00"
+                  "rate": 4.9,
+                  "change": "▼0.04"
                 }
               ]
             }
@@ -198,13 +198,13 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 4.81,
-                  "change": "="
+                  "rate": 4.9,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.25,
-                  "change": "▼0.02"
+                  "rate": 5.21,
+                  "change": "▼0.04"
                 }
               ]
             },
@@ -213,13 +213,13 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.01,
-                  "change": "="
+                  "rate": 5.1,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.45,
-                  "change": "▼0.02"
+                  "rate": 5.41,
+                  "change": "▼0.04"
                 }
               ]
             }
@@ -240,13 +240,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.86,
-                  "change": "="
+                  "rate": 4.96,
+                  "change": "▲0.10"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.79,
-                  "change": "▼0.04"
+                  "rate": 4.77,
+                  "change": "▼0.02"
                 }
               ]
             },
@@ -255,13 +255,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.06,
-                  "change": "="
+                  "rate": 5.16,
+                  "change": "▲0.10"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.99,
-                  "change": "▼0.04"
+                  "rate": 4.97,
+                  "change": "▼0.02"
                 }
               ]
             }
@@ -282,18 +282,18 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 4.95,
-                  "change": "="
+                  "rate": 5.04,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.02,
-                  "change": "▼0.00"
+                  "rate": 4.97,
+                  "change": "▼0.05"
                 },
                 {
                   "period": "10년고정",
-                  "rate": 5.01,
-                  "change": "▼0.02"
+                  "rate": 4.97,
+                  "change": "▼0.04"
                 }
               ]
             },
@@ -302,18 +302,18 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 5.12,
-                  "change": "="
+                  "rate": 5.21,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.19,
-                  "change": "▼0.00"
+                  "rate": 5.14,
+                  "change": "▼0.05"
                 },
                 {
                   "period": "10년고정",
-                  "rate": 5.18,
-                  "change": "▼0.02"
+                  "rate": 5.14,
+                  "change": "▼0.04"
                 }
               ]
             }
@@ -335,17 +335,17 @@
                 {
                   "period": "1년",
                   "rate": 5.12,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "3년",
                   "rate": 5.17,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "5년주기",
                   "rate": 5.1,
-                  "change": "▼0.03"
+                  "change": "="
                 }
               ]
             },
@@ -355,17 +355,17 @@
                 {
                   "period": "1년",
                   "rate": 5.12,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "3년",
                   "rate": 5.17,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "5년주기",
                   "rate": 5.1,
-                  "change": "▼0.03"
+                  "change": "="
                 }
               ]
             }
@@ -385,13 +385,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.79,
-                  "change": "="
+                  "rate": 4.91,
+                  "change": "▲0.12"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.88,
-                  "change": "="
+                  "rate": 4.83,
+                  "change": "▼0.05"
                 }
               ]
             },
@@ -400,13 +400,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.99,
-                  "change": "="
+                  "rate": 5.11,
+                  "change": "▲0.12"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.08,
-                  "change": "="
+                  "rate": 5.03,
+                  "change": "▼0.05"
                 }
               ]
             }
@@ -427,28 +427,28 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.03,
-                  "change": "="
+                  "rate": 5.12,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 5.13,
-                  "change": "="
+                  "rate": 5.22,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "3년",
-                  "rate": 4.95,
-                  "change": "▲0.01"
+                  "rate": 4.91,
+                  "change": "▼0.04"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.93,
-                  "change": "="
+                  "rate": 4.98,
+                  "change": "▲0.05"
                 },
                 {
                   "period": "5년혼합",
-                  "rate": 4.93,
-                  "change": "="
+                  "rate": 4.88,
+                  "change": "▼0.05"
                 }
               ]
             },
@@ -457,28 +457,28 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.03,
-                  "change": "="
+                  "rate": 5.12,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 5.13,
-                  "change": "="
+                  "rate": 5.22,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "3년",
-                  "rate": 4.95,
-                  "change": "▲0.01"
+                  "rate": 4.91,
+                  "change": "▼0.04"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.93,
-                  "change": "="
+                  "rate": 4.98,
+                  "change": "▲0.05"
                 },
                 {
                   "period": "5년혼합",
-                  "rate": 4.93,
-                  "change": "="
+                  "rate": 4.88,
+                  "change": "▼0.05"
                 }
               ]
             }
@@ -497,13 +497,13 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.14,
-                  "change": "="
+                  "rate": 5.26,
+                  "change": "▲0.12"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.74,
-                  "change": "="
+                  "rate": 4.69,
+                  "change": "▼0.05"
                 }
               ]
             },
@@ -512,13 +512,13 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.14,
-                  "change": "="
+                  "rate": 5.26,
+                  "change": "▲0.12"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 4.74,
-                  "change": "="
+                  "rate": 4.69,
+                  "change": "▼0.05"
                 }
               ]
             }
@@ -539,7 +539,7 @@
                 {
                   "period": "5년주기",
                   "rate": 5.27,
-                  "change": "▼0.06"
+                  "change": "="
                 }
               ]
             },
@@ -549,7 +549,7 @@
                 {
                   "period": "5년주기",
                   "rate": 5.27,
-                  "change": "▼0.06"
+                  "change": "="
                 }
               ]
             }
@@ -828,7 +828,7 @@
       ]
     },
     "주거용오피스텔": {
-      "asOf": "2026.12.15(화) 기준 금리표",
+      "asOf": "2026.12.16(수) 기준 금리표",
       "periods": [
         "3개월",
         "6개월",
@@ -842,7 +842,7 @@
       "lowestByPeriod": [
         {
           "period": "6개월",
-          "rate": 4.93,
+          "rate": 4.92,
           "bank": "신한은행",
           "label": "매매"
         },
@@ -854,13 +854,13 @@
         },
         {
           "period": "3년",
-          "rate": 5.05,
+          "rate": 5.01,
           "bank": "부산은행",
           "label": "매매"
         },
         {
           "period": "5년주기",
-          "rate": 5.03,
+          "rate": 4.98,
           "bank": "부산은행",
           "label": "매매"
         },
@@ -886,8 +886,8 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.23,
-                  "change": "="
+                  "rate": 5.32,
+                  "change": "▲0.09"
                 }
               ]
             },
@@ -896,8 +896,8 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 5.23,
-                  "change": "="
+                  "rate": 5.32,
+                  "change": "▲0.09"
                 }
               ]
             }
@@ -917,13 +917,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.93,
+                  "rate": 4.92,
                   "change": "▼0.01"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.54,
-                  "change": "▼0.02"
+                  "rate": 5.5,
+                  "change": "▼0.04"
                 }
               ]
             },
@@ -932,13 +932,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.93,
+                  "rate": 4.92,
                   "change": "▼0.01"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.54,
-                  "change": "▼0.02"
+                  "rate": 5.5,
+                  "change": "▼0.04"
                 }
               ]
             }
@@ -958,7 +958,7 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.36,
+                  "rate": 5.35,
                   "change": "▼0.01"
                 }
               ]
@@ -968,7 +968,7 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.36,
+                  "rate": 5.35,
                   "change": "▼0.01"
                 }
               ]
@@ -987,8 +987,8 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.98,
-                  "change": "="
+                  "rate": 6.1,
+                  "change": "▲0.12"
                 }
               ]
             },
@@ -997,8 +997,8 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.98,
-                  "change": "="
+                  "rate": 6.1,
+                  "change": "▲0.12"
                 }
               ]
             }
@@ -1018,8 +1018,8 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.71,
-                  "change": "="
+                  "rate": 5.81,
+                  "change": "▲0.10"
                 }
               ]
             },
@@ -1029,7 +1029,7 @@
                 {
                   "period": "6개월",
                   "rate": 5.91,
-                  "change": "="
+                  "change": "▲0.10"
                 }
               ]
             }
@@ -1049,8 +1049,8 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.8,
-                  "change": "="
+                  "rate": 5.81,
+                  "change": "▲0.01"
                 }
               ]
             },
@@ -1059,8 +1059,8 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.8,
-                  "change": "="
+                  "rate": 5.81,
+                  "change": "▲0.01"
                 }
               ]
             }
@@ -1081,17 +1081,17 @@
                 {
                   "period": "1년",
                   "rate": 5.12,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "3년",
                   "rate": 5.17,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "5년주기",
                   "rate": 5.1,
-                  "change": "▼0.03"
+                  "change": "="
                 }
               ]
             },
@@ -1101,17 +1101,17 @@
                 {
                   "period": "1년",
                   "rate": 5.12,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "3년",
                   "rate": 5.17,
-                  "change": "▼0.02"
+                  "change": "="
                 },
                 {
                   "period": "5년주기",
                   "rate": 5.1,
-                  "change": "▼0.03"
+                  "change": "="
                 }
               ]
             }
@@ -1130,23 +1130,23 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.13,
-                  "change": "="
+                  "rate": 5.22,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 5.13,
-                  "change": "="
+                  "rate": 5.22,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "3년",
-                  "rate": 5.05,
-                  "change": "▲0.01"
+                  "rate": 5.01,
+                  "change": "▼0.04"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.03,
-                  "change": "="
+                  "rate": 4.98,
+                  "change": "▼0.05"
                 }
               ]
             },
@@ -1155,23 +1155,23 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 5.33,
-                  "change": "="
+                  "rate": 5.42,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 5.33,
-                  "change": "="
+                  "rate": 5.42,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "3년",
-                  "rate": 5.25,
-                  "change": "▲0.01"
+                  "rate": 5.21,
+                  "change": "▼0.04"
                 },
                 {
                   "period": "5년주기",
-                  "rate": 5.23,
-                  "change": "="
+                  "rate": 5.18,
+                  "change": "▼0.05"
                 }
               ]
             }
@@ -1192,7 +1192,7 @@
                 {
                   "period": "5년주기",
                   "rate": 5.48,
-                  "change": "▼0.06"
+                  "change": "="
                 }
               ]
             },
@@ -1202,7 +1202,7 @@
                 {
                   "period": "5년주기",
                   "rate": 5.48,
-                  "change": "▼0.06"
+                  "change": "="
                 }
               ]
             }
@@ -1287,7 +1287,7 @@
       ]
     },
     "전세대출": {
-      "asOf": "2026.12.15(화) 기준 금리표",
+      "asOf": "2026.12.16(수) 기준 금리표",
       "periods": [
         "3개월",
         "6개월",
@@ -1297,25 +1297,25 @@
       "lowestByPeriod": [
         {
           "period": "3개월",
-          "rate": 3.9,
+          "rate": 3.96,
           "bank": "농협은행",
           "label": "안심전세"
         },
         {
           "period": "6개월",
-          "rate": 4.16,
+          "rate": 4.31,
           "bank": "농협은행",
           "label": "안심전세"
         },
         {
           "period": "1년",
-          "rate": 4.39,
+          "rate": 4.48,
           "bank": "우리은행",
           "label": "안심전세"
         },
         {
           "period": "2년",
-          "rate": 4.35,
+          "rate": 4.34,
           "bank": "농협은행",
           "label": "안심전세"
         }
@@ -1329,8 +1329,8 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 4.69,
-                  "change": "="
+                  "rate": 4.78,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
@@ -1344,8 +1344,8 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 4.86,
-                  "change": "="
+                  "rate": 4.95,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
@@ -1359,12 +1359,12 @@
               "rates": [
                 {
                   "period": "1년",
-                  "rate": 4.69,
-                  "change": "="
+                  "rate": 4.78,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.82,
+                  "rate": 4.88,
                   "change": "="
                 }
               ]
@@ -1386,13 +1386,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.85,
+                  "rate": 4.84,
                   "change": "▼0.01"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.58,
-                  "change": "▼0.01"
+                  "rate": 4.55,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1401,13 +1401,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.73,
+                  "rate": 4.72,
                   "change": "▼0.01"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.47,
-                  "change": "▼0.01"
+                  "rate": 4.44,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1416,13 +1416,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.74,
+                  "rate": 4.73,
                   "change": "▼0.01"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.58,
-                  "change": "▼0.01"
+                  "rate": 4.55,
+                  "change": "▼0.03"
                 }
               ]
             }
@@ -1443,18 +1443,18 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.74,
-                  "change": "▼0.01"
+                  "rate": 4.72,
+                  "change": "▼0.02"
                 },
                 {
                   "period": "1년",
-                  "rate": 5.06,
-                  "change": "▼0.00"
+                  "rate": 5.08,
+                  "change": "▲0.01"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.04,
-                  "change": "▼0.00"
+                  "rate": 5.02,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1463,13 +1463,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.59,
-                  "change": "▼0.01"
+                  "rate": 4.57,
+                  "change": "▼0.02"
                 },
                 {
                   "period": "1년",
-                  "rate": 4.91,
-                  "change": "▼0.00"
+                  "rate": 4.93,
+                  "change": "▲0.01"
                 }
               ]
             },
@@ -1478,18 +1478,18 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.52,
-                  "change": "▼0.01"
+                  "rate": 4.5,
+                  "change": "▼0.02"
                 },
                 {
                   "period": "1년",
-                  "rate": 4.79,
-                  "change": "▼0.00"
+                  "rate": 4.81,
+                  "change": "▲0.01"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.77,
-                  "change": "▼0.00"
+                  "rate": 4.75,
+                  "change": "▼0.03"
                 }
               ]
             }
@@ -1510,18 +1510,18 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.57,
-                  "change": "="
+                  "rate": 4.66,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 4.45,
-                  "change": "="
+                  "rate": 4.54,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.43,
-                  "change": "▼0.01"
+                  "rate": 5.4,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1530,18 +1530,18 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.51,
-                  "change": "="
+                  "rate": 4.6,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 4.39,
-                  "change": "="
+                  "rate": 4.48,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.52,
-                  "change": "▼0.01"
+                  "rate": 5.49,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1550,18 +1550,18 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.51,
-                  "change": "="
+                  "rate": 4.6,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "1년",
-                  "rate": 4.42,
-                  "change": "="
+                  "rate": 4.51,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.42,
-                  "change": "▼0.01"
+                  "rate": 5.39,
+                  "change": "▼0.03"
                 }
               ]
             }
@@ -1582,18 +1582,18 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 4.0,
-                  "change": "="
+                  "rate": 4.06,
+                  "change": "▲0.06"
                 },
                 {
                   "period": "6개월",
-                  "rate": 4.26,
-                  "change": "="
+                  "rate": 4.41,
+                  "change": "▲0.15"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.46,
-                  "change": "▼0.02"
+                  "rate": 4.45,
+                  "change": "▼0.01"
                 }
               ]
             },
@@ -1602,18 +1602,18 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 3.9,
-                  "change": "="
+                  "rate": 3.96,
+                  "change": "▲0.06"
                 },
                 {
                   "period": "6개월",
-                  "rate": 4.16,
-                  "change": "="
+                  "rate": 4.31,
+                  "change": "▲0.15"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.35,
-                  "change": "▼0.02"
+                  "rate": 4.34,
+                  "change": "▼0.01"
                 }
               ]
             },
@@ -1622,18 +1622,18 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 3.96,
-                  "change": "="
+                  "rate": 4.02,
+                  "change": "▲0.06"
                 },
                 {
                   "period": "6개월",
-                  "rate": 4.22,
-                  "change": "="
+                  "rate": 4.37,
+                  "change": "▲0.15"
                 },
                 {
                   "period": "2년",
-                  "rate": 4.42,
-                  "change": "▼0.02"
+                  "rate": 4.41,
+                  "change": "▼0.01"
                 }
               ]
             }
@@ -1654,8 +1654,8 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 4.73,
-                  "change": "="
+                  "rate": 4.82,
+                  "change": "▲0.09"
                 }
               ]
             },
@@ -1664,8 +1664,8 @@
               "rates": [
                 {
                   "period": "3개월",
-                  "rate": 4.61,
-                  "change": "="
+                  "rate": 4.7,
+                  "change": "▲0.09"
                 }
               ]
             }
@@ -1686,13 +1686,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.61,
-                  "change": "="
+                  "rate": 4.7,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.55,
-                  "change": "="
+                  "rate": 5.52,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1701,13 +1701,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.61,
-                  "change": "="
+                  "rate": 4.7,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.25,
-                  "change": "="
+                  "rate": 5.22,
+                  "change": "▼0.03"
                 }
               ]
             },
@@ -1716,13 +1716,13 @@
               "rates": [
                 {
                   "period": "6개월",
-                  "rate": 4.61,
-                  "change": "="
+                  "rate": 4.7,
+                  "change": "▲0.09"
                 },
                 {
                   "period": "2년",
-                  "rate": 5.25,
-                  "change": "="
+                  "rate": 5.22,
+                  "change": "▼0.03"
                 }
               ]
             }
