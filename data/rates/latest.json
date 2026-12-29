@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28 10:16",
-  "windowFrom": "2026-12-27 10:16",
+  "generatedAt": "2026-12-29 12:44",
+  "windowFrom": "2026-12-28 12:44",
   "summary": {
     "아파트담보대출": {
-      "count": 19,
-      "min": 2.93,
+      "count": 13,
+      "min": 3.56,
       "median": 5.1
     },
     "전세대출": {
@@ -22,141 +22,99 @@
     {
       "category": "아파트담보대출",
       "minRate": 5.1,
-      "finishAt": "2026-12-28 10:00",
+      "finishAt": "2026-12-29 12:27",
       "method": "생활자금",
+      "pawn": "아파트"
+    },
+    {
+      "category": "아파트담보대출",
+      "minRate": 4.82,
+      "finishAt": "2026-12-29 12:15",
+      "method": "사업자금",
       "pawn": "아파트"
     },
     {
       "category": "전세대출",
       "minRate": 5.6,
-      "finishAt": "2026-12-28 09:56",
+      "finishAt": "2026-12-29 11:48",
       "method": "전세자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
       "minRate": 5.1,
-      "finishAt": "2026-12-28 09:55",
+      "finishAt": "2026-12-29 11:37",
       "method": "구입자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
-      "minRate": 5.1,
-      "finishAt": "2026-12-28 09:47",
-      "method": "생활자금",
+      "minRate": 3.64,
+      "finishAt": "2026-12-29 11:36",
+      "method": "사업자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
       "minRate": 5.1,
-      "finishAt": "2026-12-28 09:43",
-      "method": "생활자금",
+      "finishAt": "2026-12-29 11:09",
+      "method": "구입자금",
+      "pawn": "아파트"
+    },
+    {
+      "category": "아파트담보대출",
+      "minRate": 5.7,
+      "finishAt": "2026-12-29 11:05",
+      "method": "사업자금",
+      "pawn": "아파트"
+    },
+    {
+      "category": "아파트담보대출",
+      "minRate": 5.1,
+      "finishAt": "2026-12-29 10:46",
+      "method": "구입자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
       "minRate": 5.0,
-      "finishAt": "2026-12-28 09:29",
+      "finishAt": "2026-12-29 10:39",
+      "method": "생활자금",
+      "pawn": "아파트"
+    },
+    {
+      "category": "아파트담보대출",
+      "minRate": 3.56,
+      "finishAt": "2026-12-29 09:51",
       "method": "생활자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
       "minRate": 5.1,
-      "finishAt": "2026-12-28 09:24",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 5.1,
-      "finishAt": "2026-12-28 09:05",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 5.1,
-      "finishAt": "2026-12-28 09:01",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 5.2,
-      "finishAt": "2026-12-28 08:54",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 5.1,
-      "finishAt": "2026-12-28 08:53",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 2.97,
-      "finishAt": "2026-12-28 08:12",
-      "method": "사업자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 5.1,
-      "finishAt": "2026-12-28 08:08",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 4.8,
-      "finishAt": "2026-12-28 07:32",
+      "finishAt": "2026-12-29 09:02",
       "method": "구입자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
-      "minRate": 13.0,
-      "finishAt": "2026-12-28 07:29",
-      "method": "구입자금",
+      "minRate": 5.1,
+      "finishAt": "2026-12-29 08:08",
+      "method": "생활자금",
+      "pawn": "아파트"
+    },
+    {
+      "category": "아파트담보대출",
+      "minRate": 5.1,
+      "finishAt": "2026-12-29 05:41",
+      "method": "생활자금",
       "pawn": "아파트"
     },
     {
       "category": "아파트담보대출",
       "minRate": 8.5,
-      "finishAt": "2026-12-28 07:22",
+      "finishAt": "2026-12-29 04:47",
       "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 2.93,
-      "finishAt": "2026-12-28 07:18",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 2.93,
-      "finishAt": "2026-12-28 07:14",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 2.93,
-      "finishAt": "2026-12-28 06:22",
-      "method": "생활자금",
-      "pawn": "아파트"
-    },
-    {
-      "category": "아파트담보대출",
-      "minRate": 2.97,
-      "finishAt": "2026-12-28 05:28",
-      "method": "사업자금",
       "pawn": "아파트"
     }
   ]
